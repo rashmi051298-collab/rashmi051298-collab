@@ -15,7 +15,7 @@
 
 ## About Me
 
-AI/ML Engineer with 3+ years of total experience. I build Generative AI and NLP applications in Python at **Silicon Interfaces**, after 2.5+ years in enterprise IT operations at **Volkswagen Group**, where I managed identity and access for global users.
+AI Engineer with hands-on experience developing Generative AI and Retrieval-Augmented Generation (RAG) applications using Python, LangChain, LLMs, FastAPI, and Vector Databases. Skilled in building end-to-end AI solutions including data ingestion, embedding pipelines, semantic search, prompt engineering, and API deployment. Strong foundation in machine learning, NLP, and data engineering with multiple production-style AI projects. Seeking opportunities to contribute as an AI Engineer, GenAI Engineer, or Machine Learning Engineer in building intelligent, scalable applications.
 
 - 🔭 Building end-to-end AI applications: RAG, NLP and transformer fine-tuning
 - 🎓 Completed Artificial Intelligence & Machine Learning training with the **Ace Performance** grade (Nov 2026)
